@@ -1,0 +1,16 @@
+*Skill creada:* escribir-tests, propósito, crear mas tests de mi proyecto
+
+*Decisiones de diseño tomadas:*
+  [Decisión 1: Decidi crear tests exhaustivos para el CompanyServiceImpl y el CompanyController siguiendo el patrón del proyecto, por que quería probar como realiza lo test
+
+*Qué me resultó fácil:*
+  Me resulto fácil darle instrucciones a Claude code
+
+*Qué me resultó ambiguo o difícil de decidir:*
+  Nada
+
+*Tiempo real invertido:*
+  5 min
+
+*Qué probarías si tuvieras más tiempo:*
+  todos los test por cada componente de mi proyecto
